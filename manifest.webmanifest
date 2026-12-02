@@ -1,0 +1,12 @@
+{
+  "name": "DLS | KING TURK",
+  "short_name": "KING TURK",
+  "description": "مرکز اختصاصی Dream League Soccer",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#080b0a",
+  "theme_color": "#080b0a",
+  "icons": []
+}
